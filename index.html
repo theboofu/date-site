@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>برای تو 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="page active" id="page1">
+  <img src="cat.jpg" class="cat-img">
+  <h1>🌸 با من میای بیرون؟ 🌸</h1>
+  <div class="buttons">
+    <button class="yes-btn" onclick="nextPage(2)">بله 💗</button>
+    <button class="no-btn" id="noBtn">نه 🙈</button>
+  </div>
+</div>
+
+<div class="page" id="page2">
+  <h1>وای واقعاً گفتی بله؟ 😭</h1>
+  <p>راستش انتظار داشتم نه بگی 😅</p>
+  <button class="yes-btn" onclick="nextPage(3)">اوکی اوکی →</button>
+</div>
+
+<div class="page" id="page3">
+  <h1>📅 خب… کی آزادی؟</h1>
+  <input type="date">
+  <select>
+    <option>ساعت را انتخاب کن</option>
+    <option>4 PM</option>
+    <option>5 PM</option>
+    <option>6 PM</option>
+    <option>7 PM</option>
+  </select>
+  <button class="yes-btn" onclick="nextPage(4)">ثبت تاریخ 💗</button>
+</div>
+
+<div class="page" id="page4">
+  <h1>🍽️ امروز چی بخوریم؟</h1>
+  <div class="food-grid">
+    <button onclick="nextPage(5)">🍕 پیتزا</button>
+    <button onclick="nextPage(5)">🍔 همبرگر</button>
+    <button onclick="nextPage(5)">🍣 سوشی</button>
+    <button onclick="nextPage(5)">🌭 هات داگ</button>
+    <button onclick="nextPage(5)">🥙 سمبوسه</button>
+    <button onclick="nextPage(5)">🧆 فلافل</button>
+  </div>
+</div>
+
+<div class="page" id="page5">
+  <h1>🤍 خوشحالم نه نگفتی</h1>
+  <p>پس آماده باش، میام دنبالت 🚗</p>
+  <h2>🌸 منتظر اون روزم 🌸</h2>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

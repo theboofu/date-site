@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Tahoma;
+  background: linear-gradient(135deg, #ffd6e7, #ffeef5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+}
+
+.page {
+  display: none;
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.page.active {
+  display: block;
+}
+
+.cat-img {
+  width: 150px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #5b2b42;
+}
+
+p {
+  color: #555;
+}
+
+.buttons {
+  margin-top: 30px;
+  position: relative;
+  height: 100px;
+}
+
+button {
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.yes-btn {
+  background: hotpink;
+  color: white;
+}
+
+.no-btn {
+  background: mediumpurple;
+  color: white;
+  position: absolute;
+}
+
+input, select {
+  width: 90%;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.food-grid button {
+  background: #fff5fa;
+  border: 2px solid pink;
+}
